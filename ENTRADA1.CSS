@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #00cc66, #0099ff); /* verde y azul */
+  color: white;
+  text-align: center;
+}
+
+.pagina {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  border: none; /* sin líneas */
+  box-shadow: none; /* sin sombra */
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+}
+
+nav {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none; /* sin borde */
+  background-color: #0066cc;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.landscapes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
+}
+
+.dropzone {
+  width: 150px;
+  min-height: 150px;
+  background-color: rgba(255,255,255,0.2);
+  border: none; /* sin líneas */
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: none;
+}
+
+.draggables {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.drag {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: grab;
+  margin: 5px;
+  border: none;
+  box-shadow: none;
+}
+
+.correct {
+  background-color: green;
+  color: white;
+  border: none;
+}
+
+.incorrect {
+  background-color: red;
+  color: white;
+  border: none;
+}
