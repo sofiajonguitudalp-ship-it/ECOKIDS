@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>EcoKids</title>
+  <link rel="stylesheet" href="entrada1.css" />
+</head>
+<body>
+
+  <section id="inicio" class="pagina">
+    <header>
+      <h1>Bienvenido a EcoKids</h1>
+      <p>Selecciona una opción para comenzar:</p>
+    </header>
+    <div class="cards">
+      <div class="card" onclick="navegar('juego')">
+        <img src="ciclos-biogeoquimicos-e1562261016270.jpg" alt="Ciclos Biogeoquímicos" />
+        <h3>Ciclos Biogeoquímicos</h3>
+      </div>
+      <div class="card">
+        <img src="OIP (1).webp" alt="Relaciones Intraespecíficas" />
+        <h3>Relaciones Intraespecíficas</h3>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="juego" class="pagina" style="display: none;">
+    <nav>
+      <button onclick="navegar('inicio')">← Inicio</button>
+      <button onclick="navegar('examen')">Examen</button>
+    </nav>
+    <h2>Juego: Ciclos Biogeoquímicos</h2>
+    <p>Nivel actual: <span id="nivel">1</span></p>
+    <div class="landscapes">
+      <div class="dropzone" data-target="agua">Agua</div>
+      <div class="dropzone" data-target="carbono">Carbono</div>
+      <div class="dropzone" data-target="nitrógeno">Nitrógeno</div>
+    </div>
+    <div class="draggables" id="draggables"></div>
+    <button onclick="resetGame()">Reiniciar Juego</button>
+  </section>
+
+  
+  <section id="examen" class="pagina" style="display: none;">
+    <nav>
+      <button onclick="navegar('inicio')">← Inicio</button>
+      <button onclick="navegar('juego')">Juego</button>
+    </nav>
+    <h2>Examen: Ciclos Biogeoquímicos</h2>
+    <form id="quiz-form"></form>
+    <button onclick="submitQuiz()">Enviar Examen</button>
+    <button onclick="resetQuiz()">Reiniciar Examen</button>
+    <p id="score"></p>
+  </section>
+
+  <script src="entrada1.js"></script>
+</body>
+</html>
